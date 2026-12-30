@@ -40,6 +40,6 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="MSTest" Version="4.5.3" />
-    <PackageReference Include="Skladasu" Version="2.0.2714.497" />
+    <PackageReference Include="Skladasu" Version="2.0.2716.458" />
   </ItemGroup>
 </Project>
